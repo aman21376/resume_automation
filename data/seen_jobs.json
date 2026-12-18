@@ -41,6 +41,13 @@
     "source": "indeed",
     "title": "(Junior) Account Manager (m/w/d)"
   },
+  "(junior) ai product manager (m/w/d)|artefact|DE": {
+    "company": "Artefact",
+    "first_seen": "2026-12-18",
+    "region": "DE",
+    "source": "indeed",
+    "title": "(Junior) AI Product Manager (m/w/d)"
+  },
   "(junior) growth & activation manager|cloover|DE": {
     "company": "Cloover",
     "first_seen": "2026-10-20",
@@ -285,6 +292,13 @@
     "region": "IN",
     "source": "indeed",
     "title": "Ad Operations Executive"
+  },
+  "advanced business analyst i|novo|IN": {
+    "company": "Novo",
+    "first_seen": "2026-12-18",
+    "region": "IN",
+    "source": "indeed",
+    "title": "Advanced Business Analyst I"
   },
   "advanced specialist, agile business analyst|pearson|UK": {
     "company": "Pearson",
@@ -1882,6 +1896,13 @@
     "source": "linkedin",
     "title": "Associate Product Manager"
   },
+  "associate product manager|global payments|UK": {
+    "company": "Global Payments",
+    "first_seen": "2026-12-18",
+    "region": "UK",
+    "source": "indeed",
+    "title": "Associate Product Manager"
+  },
   "associate product manager|government digital service|UK": {
     "company": "Government Digital Service",
     "first_seen": "2026-11-03",
@@ -2090,6 +2111,13 @@
     "first_seen": "2026-08-22",
     "region": "NL",
     "source": "linkedin",
+    "title": "Associate Product Manager"
+  },
+  "associate product manager|swoop funding|IE": {
+    "company": "Swoop Funding",
+    "first_seen": "2026-12-18",
+    "region": "IE",
+    "source": "indeed",
     "title": "Associate Product Manager"
   },
   "associate product manager|tesco|IN": {
@@ -2700,6 +2728,13 @@
     "region": "NL",
     "source": "linkedin",
     "title": "Business Analist PEGA"
+  },
+  "business analist salesforce|arag rechtsbijstand|NL": {
+    "company": "ARAG Rechtsbijstand",
+    "first_seen": "2026-12-18",
+    "region": "NL",
+    "source": "linkedin",
+    "title": "Business Analist Salesforce"
   },
   "business analist | bouw mee aan de toekomst van tmc!|tmc|NL": {
     "company": "TMC",
@@ -5022,6 +5057,13 @@
     "company": "Clean Harbors",
     "first_seen": "2026-08-02",
     "region": "IN",
+    "source": "linkedin",
+    "title": "Business Analyst"
+  },
+  "business analyst|cleopatra enterprise|NL": {
+    "company": "Cleopatra Enterprise",
+    "first_seen": "2026-12-18",
+    "region": "NL",
     "source": "linkedin",
     "title": "Business Analyst"
   },
@@ -9407,6 +9449,13 @@
     "source": "linkedin",
     "title": "Data Analyst - (Mid level)(F/M/X)"
   },
+  "data analyst - customer insights (sql)|global payments inc.|IE": {
+    "company": "Global Payments Inc.",
+    "first_seen": "2026-12-18",
+    "region": "IE",
+    "source": "linkedin",
+    "title": "Data Analyst - Customer Insights (SQL)"
+  },
   "data analyst - global payment - singapore open - global payment|bytedance|SG": {
     "company": "ByteDance",
     "first_seen": "2026-10-29",
@@ -9561,9 +9610,23 @@
     "source": "linkedin",
     "title": "Data Analyst"
   },
+  "data analyst|huxley|NL": {
+    "company": "Huxley",
+    "first_seen": "2026-12-18",
+    "region": "NL",
+    "source": "linkedin",
+    "title": "Data Analyst"
+  },
   "data analyst|insify|NL": {
     "company": "Insify",
     "first_seen": "2026-09-04",
+    "region": "NL",
+    "source": "linkedin",
+    "title": "Data Analyst"
+  },
+  "data analyst|jobgether|NL": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-18",
     "region": "NL",
     "source": "linkedin",
     "title": "Data Analyst"
@@ -9628,6 +9691,13 @@
     "company": "Syntrace",
     "first_seen": "2026-10-12",
     "region": "DE",
+    "source": "linkedin",
+    "title": "Data Analyst"
+  },
+  "data analyst|tebi|NL": {
+    "company": "Tebi",
+    "first_seen": "2026-12-18",
+    "region": "NL",
     "source": "linkedin",
     "title": "Data Analyst"
   },
@@ -9833,6 +9903,13 @@
     "region": "SG",
     "source": "linkedin",
     "title": "Data Product Owner (f/m/d) - Vendor Market Data"
+  },
+  "data product owner (w/m/d) - hybrid in berlin|arsipa gruppe|DE": {
+    "company": "Arsipa Gruppe",
+    "first_seen": "2026-12-18",
+    "region": "DE",
+    "source": "indeed",
+    "title": "Data Product Owner (w/m/d) - hybrid in Berlin"
   },
   "data product owner (w/m/d)|finanzen.net gmbh|DE": {
     "company": "finanzen.net GmbH",
@@ -10842,6 +10919,13 @@
     "source": "linkedin",
     "title": "E-commerce Manager - Middle East"
   },
+  "e-commerce manager - the little green bag|vonk recruitment|NL": {
+    "company": "Vonk Recruitment",
+    "first_seen": "2026-12-18",
+    "region": "NL",
+    "source": "linkedin",
+    "title": "E-commerce Manager - The Little Green Bag"
+  },
   "e-commerce manager, lacoste & guess|chalhoub group|AE": {
     "company": "Chalhoub Group",
     "first_seen": "2026-09-23",
@@ -10876,6 +10960,13 @@
     "region": "IE",
     "source": "linkedin",
     "title": "E-Commerce Manager"
+  },
+  "e-commerce manager|my jewellery|NL": {
+    "company": "My Jewellery",
+    "first_seen": "2026-12-18",
+    "region": "NL",
+    "source": "linkedin",
+    "title": "E-commerce manager"
   },
   "e-commerce manager|vynevo|NL": {
     "company": "Vynevo",
@@ -10988,6 +11079,13 @@
     "region": "UK",
     "source": "indeed",
     "title": "eCommerce Growth Manager"
+  },
+  "ecommerce manager|etoile group|AE": {
+    "company": "Etoile Group",
+    "first_seen": "2026-12-18",
+    "region": "AE",
+    "source": "linkedin",
+    "title": "Ecommerce Manager"
   },
   "ecommerce manager|himalaya wellness europe|AE": {
     "company": "Himalaya Wellness Europe",
@@ -11850,6 +11948,13 @@
     "source": "linkedin",
     "title": "Global Growth Marketing Specialist"
   },
+  "global it business analyst project management (large projects)|hilti nederland bv|NL": {
+    "company": "Hilti Nederland BV",
+    "first_seen": "2026-12-18",
+    "region": "NL",
+    "source": "linkedin",
+    "title": "Global IT Business Analyst Project Management (Large Projects)"
+  },
   "global product manager (flavor/ingredients-food)|qlm search|NL": {
     "company": "QLM Search",
     "first_seen": "2026-08-03",
@@ -11870,6 +11975,13 @@
     "region": "UK",
     "source": "indeed",
     "title": "Global Product Manager"
+  },
+  "global relationship manager|genpact|IN": {
+    "company": "Genpact",
+    "first_seen": "2026-12-18",
+    "region": "IN",
+    "source": "indeed",
+    "title": "Global Relationship Manager"
   },
   "global renewals operations manager|anaplan|IN": {
     "company": "Anaplan",
@@ -13236,12 +13348,26 @@
     "source": "linkedin",
     "title": "Growth Marketing Manager"
   },
+  "growth marketing manager|eurodev - european business development group|NL": {
+    "company": "EuroDev - European Business Development Group",
+    "first_seen": "2026-12-18",
+    "region": "NL",
+    "source": "linkedin",
+    "title": "Growth Marketing Manager"
+  },
   "growth marketing manager|finscale marketing management llc|AE": {
     "company": "Finscale Marketing Management LLC",
     "first_seen": "2026-10-30",
     "region": "AE",
     "source": "indeed",
     "title": "Growth Marketing Manager"
+  },
+  "growth marketing manager|flutch technologies|IN": {
+    "company": "Flutch Technologies",
+    "first_seen": "2026-12-18",
+    "region": "IN",
+    "source": "indeed",
+    "title": "Growth marketing manager"
   },
   "growth marketing manager|geistm|IE": {
     "company": "GeistM",
@@ -13331,6 +13457,13 @@
     "company": "Mammoth Brands",
     "first_seen": "2026-09-24",
     "region": "UK",
+    "source": "linkedin",
+    "title": "Growth Marketing Manager"
+  },
+  "growth marketing manager|marketstar|IE": {
+    "company": "MarketStar",
+    "first_seen": "2026-12-18",
+    "region": "IE",
     "source": "linkedin",
     "title": "Growth Marketing Manager"
   },
@@ -13429,6 +13562,13 @@
     "company": "Up Talent",
     "first_seen": "2026-12-15",
     "region": "UK",
+    "source": "linkedin",
+    "title": "Growth Marketing Manager"
+  },
+  "growth marketing manager|valeo health me|IN": {
+    "company": "Valeo Health ME",
+    "first_seen": "2026-12-18",
+    "region": "IN",
     "source": "linkedin",
     "title": "Growth Marketing Manager"
   },
@@ -14087,6 +14227,13 @@
     "company": "1st Visa International",
     "first_seen": "2026-10-26",
     "region": "UK",
+    "source": "indeed",
+    "title": "IT Business Analyst"
+  },
+  "it business analyst|aptiv|IE": {
+    "company": "Aptiv",
+    "first_seen": "2026-12-18",
+    "region": "IE",
     "source": "indeed",
     "title": "IT Business Analyst"
   },
@@ -14909,6 +15056,13 @@
     "source": "linkedin",
     "title": "Junior Product Manager"
   },
+  "junior product manager|medline industries|NL": {
+    "company": "Medline Industries",
+    "first_seen": "2026-12-18",
+    "region": "NL",
+    "source": "indeed",
+    "title": "Junior Product Manager"
+  },
   "junior product manager|mitsubishi turbocharger and engine europe|NL": {
     "company": "Mitsubishi Turbocharger and Engine Europe",
     "first_seen": "2026-07-27",
@@ -14928,6 +15082,13 @@
     "first_seen": "2026-09-06",
     "region": "NL",
     "source": "linkedin",
+    "title": "Junior Product Manager"
+  },
+  "junior product manager|shl|UK": {
+    "company": "SHL",
+    "first_seen": "2026-12-18",
+    "region": "UK",
+    "source": "indeed",
     "title": "Junior Product Manager"
   },
   "junior product owner / project manager|clever\u00b0franke|NL": {
@@ -15357,6 +15518,13 @@
     "source": "indeed",
     "title": "Manager Digital Process Excellence"
   },
+  "manager e-commerce benelux|swiss sense|NL": {
+    "company": "Swiss Sense",
+    "first_seen": "2026-12-18",
+    "region": "NL",
+    "source": "linkedin",
+    "title": "Manager E-Commerce Benelux"
+  },
   "manager growth & community|pidz - met zorg verbonden|NL": {
     "company": "PIDZ - Met zorg verbonden",
     "first_seen": "2026-08-02",
@@ -15657,6 +15825,13 @@
     "region": "AE",
     "source": "indeed",
     "title": "Marine Sales Engineer"
+  },
+  "maritime product builder (product owner & analyst)|uab-online b.v.|NL": {
+    "company": "UAB-ONLINE B.V.",
+    "first_seen": "2026-12-18",
+    "region": "NL",
+    "source": "indeed",
+    "title": "Maritime Product Builder (Product Owner & Analyst)"
   },
   "market access analyst|lane clark & peacock|UK": {
     "company": "Lane Clark & Peacock",
@@ -16091,6 +16266,13 @@
     "region": "DE",
     "source": "linkedin",
     "title": "Marketing Manager Performance & Growth (m/w/d)"
+  },
+  "marketing manager sme & partnerships|buckaroo|NL": {
+    "company": "Buckaroo",
+    "first_seen": "2026-12-18",
+    "region": "NL",
+    "source": "linkedin",
+    "title": "Marketing Manager SME & Partnerships"
   },
   "marketing manager tiger \u2013 trade marketing & commercialization|the heineken company|SG": {
     "company": "The HEINEKEN Company",
@@ -17072,6 +17254,13 @@
     "source": "indeed",
     "title": "Payments Product Manager"
   },
+  "pension business analyst|pension protection fund|UK": {
+    "company": "Pension Protection Fund",
+    "first_seen": "2026-12-18",
+    "region": "UK",
+    "source": "linkedin",
+    "title": "Pension Business Analyst"
+  },
   "people & culture manager (m/w/d)|international motivation training deutschland gmbh|DE": {
     "company": "INTERNATIONAL MOTIVATION TRAINING DEUTSCHLAND GMBH",
     "first_seen": "2026-08-16",
@@ -17323,6 +17512,13 @@
     "region": "IN",
     "source": "linkedin",
     "title": "Platform Product Manager"
+  },
+  "platform product owner|take-two interactive|IE": {
+    "company": "Take-Two Interactive",
+    "first_seen": "2026-12-18",
+    "region": "IE",
+    "source": "linkedin",
+    "title": "Platform Product Owner"
   },
   "pmo analyst (f/m/d)|m\u00e9decins sans fronti\u00e8res|DE": {
     "company": "M\u00e9decins Sans Fronti\u00e8res",
@@ -18710,6 +18906,13 @@
     "source": "linkedin",
     "title": "Product Manager (Hotels)"
   },
+  "product manager (industry engagement)|inhope|NL": {
+    "company": "INHOPE",
+    "first_seen": "2026-12-18",
+    "region": "NL",
+    "source": "indeed",
+    "title": "Product Manager (Industry Engagement)"
+  },
   "product manager (investment platform)|st. james's place|UK": {
     "company": "St. James's Place",
     "first_seen": "2026-10-19",
@@ -19361,6 +19564,13 @@
     "source": "linkedin",
     "title": "Product Manager - Payments (M/F)"
   },
+  "product manager - payments|fastned|NL": {
+    "company": "Fastned",
+    "first_seen": "2026-12-18",
+    "region": "NL",
+    "source": "linkedin",
+    "title": "Product Manager - Payments"
+  },
   "product manager - payroll systems|hireful|UK": {
     "company": "hireful",
     "first_seen": "2026-09-23",
@@ -19668,6 +19878,13 @@
     "region": "LU",
     "source": "linkedin",
     "title": "Product Manager Fire Protection - 100% Remote"
+  },
+  "product manager fire suppression systems - 100% remote|rotarex|LU": {
+    "company": "Rotarex",
+    "first_seen": "2026-12-18",
+    "region": "LU",
+    "source": "linkedin",
+    "title": "Product Manager Fire Suppression Systems - 100% Remote"
   },
   "product manager handling solutions|moba group|NL": {
     "company": "Moba Group",
@@ -21902,6 +22119,13 @@
     "source": "indeed",
     "title": "Product Manager"
   },
+  "product manager|shl|UK": {
+    "company": "SHL",
+    "first_seen": "2026-12-18",
+    "region": "UK",
+    "source": "indeed",
+    "title": "Product Manager"
+  },
   "product manager|shoparize|NL": {
     "company": "Shoparize",
     "first_seen": "2026-09-16",
@@ -22047,6 +22271,13 @@
     "first_seen": "2026-08-08",
     "region": "IN",
     "source": "indeed",
+    "title": "Product Manager"
+  },
+  "product manager|talabat|AE": {
+    "company": "talabat",
+    "first_seen": "2026-12-18",
+    "region": "AE",
+    "source": "linkedin",
     "title": "Product Manager"
   },
   "product manager|talentbolt|SG": {
@@ -22917,6 +23148,13 @@
     "source": "linkedin",
     "title": "Product Mngt Mehanty Analyst (UAE Nationals ONLY)"
   },
+  "product operations analyst - search & recommendation (bahasa indonesia speaking)(1-year contract)|shopee|SG": {
+    "company": "Shopee",
+    "first_seen": "2026-12-18",
+    "region": "SG",
+    "source": "linkedin",
+    "title": "Product Operations Analyst - Search & Recommendation (Bahasa Indonesia Speaking)(1-year Contract)"
+  },
   "product operations manager|aikit pte. ltd.|SG": {
     "company": "AIKIT PTE. LTD.",
     "first_seen": "2026-10-14",
@@ -23106,6 +23344,13 @@
     "source": "linkedin",
     "title": "Product Owner (HIS & Zorg-ICT)"
   },
+  "product owner (imaging application platform)|siemens healthineers|IN": {
+    "company": "Siemens Healthineers",
+    "first_seen": "2026-12-18",
+    "region": "IN",
+    "source": "linkedin",
+    "title": "Product Owner (Imaging Application Platform)"
+  },
   "product owner (int.) - ville de montr\u00e9al|fop consultants|REMOTE": {
     "company": "FOP Consultants",
     "first_seen": "2026-10-02",
@@ -23165,6 +23410,13 @@
   "product owner (m/w/d)|bertrandt|DE": {
     "company": "Bertrandt",
     "first_seen": "2026-10-16",
+    "region": "DE",
+    "source": "indeed",
+    "title": "Product Owner (m/w/d)"
+  },
+  "product owner (m/w/d)|bettermarks gmbh|DE": {
+    "company": "bettermarks GmbH",
+    "first_seen": "2026-12-18",
     "region": "DE",
     "source": "indeed",
     "title": "Product Owner (m/w/d)"
@@ -23778,6 +24030,13 @@
     "source": "indeed",
     "title": "Product Owner Adherence"
   },
+  "product owner afas|bdo nederland|NL": {
+    "company": "BDO Nederland",
+    "first_seen": "2026-12-18",
+    "region": "NL",
+    "source": "linkedin",
+    "title": "Product Owner AFAS"
+  },
   "product owner ai assistant|brainbay|NL": {
     "company": "Brainbay",
     "first_seen": "2026-09-15",
@@ -23953,6 +24212,13 @@
     "source": "linkedin",
     "title": "Product Owner H /F"
   },
+  "product owner hybrid cloud|schiphol|NL": {
+    "company": "Schiphol",
+    "first_seen": "2026-12-18",
+    "region": "NL",
+    "source": "indeed",
+    "title": "Product Owner Hybrid Cloud"
+  },
   "product owner hybride integratieplatform|de rechtspraak|NL": {
     "company": "de Rechtspraak",
     "first_seen": "2026-10-10",
@@ -24121,6 +24387,13 @@
     "source": "linkedin",
     "title": "Product Owner Platform"
   },
+  "product owner portalen - digipoort|logius|NL": {
+    "company": "Logius",
+    "first_seen": "2026-12-18",
+    "region": "NL",
+    "source": "linkedin",
+    "title": "Product Owner Portalen - Digipoort"
+  },
   "product owner protocols and smart charging|vattenfall|DE": {
     "company": "Vattenfall",
     "first_seen": "2026-11-03",
@@ -24169,6 +24442,13 @@
     "region": "DE",
     "source": "linkedin",
     "title": "Product Owner Vertriebstechnologie (w/m/d)"
+  },
+  "product owner verzekeringen|vrieling adviesgroep|NL": {
+    "company": "Vrieling Adviesgroep",
+    "first_seen": "2026-12-18",
+    "region": "NL",
+    "source": "linkedin",
+    "title": "Product Owner Verzekeringen"
   },
   "product owner warehousing|wehkamp retail group|NL": {
     "company": "Wehkamp Retail Group",
@@ -24821,6 +25101,13 @@
     "source": "indeed",
     "title": "Product Owner"
   },
+  "product owner|diract it|NL": {
+    "company": "Diract IT",
+    "first_seen": "2026-12-18",
+    "region": "NL",
+    "source": "indeed",
+    "title": "Product Owner"
+  },
   "product owner|douane nederland|NL": {
     "company": "Douane Nederland",
     "first_seen": "2026-10-09",
@@ -24980,6 +25267,13 @@
     "first_seen": "2026-10-26",
     "region": "UK",
     "source": "linkedin",
+    "title": "Product Owner"
+  },
+  "product owner|in groupe|NL": {
+    "company": "IN GROUPE",
+    "first_seen": "2026-12-18",
+    "region": "NL",
+    "source": "indeed",
     "title": "Product Owner"
   },
   "product owner|infovision inc.|IN": {
@@ -25479,6 +25773,13 @@
     "source": "linkedin",
     "title": "Product Owner"
   },
+  "product owner|tkb - trust krediet beheer b.v.|NL": {
+    "company": "TKB - Trust Krediet Beheer B.V.",
+    "first_seen": "2026-12-18",
+    "region": "NL",
+    "source": "linkedin",
+    "title": "Product Owner"
+  },
   "product owner|tlc worldwide|IN": {
     "company": "Tlc Worldwide",
     "first_seen": "2026-08-02",
@@ -25624,6 +25925,13 @@
     "first_seen": "2026-09-26",
     "region": "UK",
     "source": "indeed",
+    "title": "Product Owner"
+  },
+  "product owner|yachtcloud|NL": {
+    "company": "YachtCloud",
+    "first_seen": "2026-12-18",
+    "region": "NL",
+    "source": "linkedin",
     "title": "Product Owner"
   },
   "product portfolio & margin analyst wood finishes emea|akzonobel|NL": {
@@ -26137,6 +26445,13 @@
     "source": "linkedin",
     "title": "Regional Growth Marketer (Acquisition) - Netherlands"
   },
+  "regional marketing manager, benelux (remote, nld)|crowdstrike|NL": {
+    "company": "CrowdStrike",
+    "first_seen": "2026-12-18",
+    "region": "NL",
+    "source": "linkedin",
+    "title": "Regional Marketing Manager, Benelux (Remote, NLD)"
+  },
   "regional product lead, ai solutions, rpsa emea (multiple languages)|google|IE": {
     "company": "Google",
     "first_seen": "2026-12-15",
@@ -26241,6 +26556,13 @@
     "region": "LU",
     "source": "indeed",
     "title": "Representative, Inside Sales"
+  },
+  "requirements analist / business analist|veldsink groep|NL": {
+    "company": "Veldsink Groep",
+    "first_seen": "2026-12-18",
+    "region": "NL",
+    "source": "linkedin",
+    "title": "Requirements Analist / Business analist"
   },
   "research analyst|hokuapps|IE": {
     "company": "HOKUAPPS",
@@ -27138,6 +27460,20 @@
     "source": "indeed",
     "title": "Solution Consultant (Business Analyst)"
   },
+  "solution marketing & product manager - molecular & pathology|roche|NL": {
+    "company": "Roche",
+    "first_seen": "2026-12-18",
+    "region": "NL",
+    "source": "indeed",
+    "title": "Solution Marketing & Product Manager - Molecular & Pathology"
+  },
+  "solution marketing & product manager - roche information solutions|roche|NL": {
+    "company": "Roche",
+    "first_seen": "2026-12-18",
+    "region": "NL",
+    "source": "indeed",
+    "title": "Solution Marketing & Product Manager - Roche Information Solutions"
+  },
   "solutions analyst iii|jpmorganchase|IE": {
     "company": "JPMorganChase",
     "first_seen": "2026-09-24",
@@ -27971,6 +28307,13 @@
     "source": "linkedin",
     "title": "Technical Product Manager, AI Platform"
   },
+  "technical product manager, developer experience & product-led growth|telnyx|IE": {
+    "company": "Telnyx",
+    "first_seen": "2026-12-18",
+    "region": "IE",
+    "source": "indeed",
+    "title": "Technical Product Manager, Developer Experience & Product-Led Growth"
+  },
   "technical product manager, regulatory data products|ten-xer|AE": {
     "company": "TEN-XER",
     "first_seen": "2026-09-26",
@@ -28066,6 +28409,13 @@
     "company": "Protex AI",
     "first_seen": "2026-08-01",
     "region": "IE",
+    "source": "linkedin",
+    "title": "Technical Product Manager"
+  },
+  "technical product manager|sentient foundation|SG": {
+    "company": "Sentient Foundation",
+    "first_seen": "2026-12-18",
+    "region": "SG",
     "source": "linkedin",
     "title": "Technical Product Manager"
   },

@@ -846,6 +846,13 @@
     "source": "indeed",
     "title": "Analysis-Business Analyst"
   },
+  "analyst (non-voice)|hcltech|IN": {
+    "company": "HCLTech",
+    "first_seen": "2026-12-22",
+    "region": "IN",
+    "source": "indeed",
+    "title": "Analyst (Non-Voice)"
+  },
   "analyst - business development & strategic planning|golden agri-resources (gar)|SG": {
     "company": "Golden Agri-Resources (GAR)",
     "first_seen": "2026-09-24",
@@ -2512,6 +2519,13 @@
     "source": "indeed",
     "title": "B2B Marketing Manager (m/w/d)"
   },
+  "b2b marketing manager (w/m/d)|imago stock & people|DE": {
+    "company": "imago stock & people",
+    "first_seen": "2026-12-22",
+    "region": "DE",
+    "source": "indeed",
+    "title": "B2B Marketing Manager (w/m/d)"
+  },
   "b2b sales & business development representative|lightfuel foods limited|REMOTE": {
     "company": "LightFuel Foods Limited",
     "first_seen": "2026-11-03",
@@ -4143,6 +4157,13 @@
     "source": "linkedin",
     "title": "Business Analyst Digital & AI Transformation"
   },
+  "business analyst digital accessibility h/f|rcube professional services s.a|LU": {
+    "company": "Rcube Professional Services S.A",
+    "first_seen": "2026-12-22",
+    "region": "LU",
+    "source": "indeed",
+    "title": "Business Analyst Digital Accessibility h/f"
+  },
   "business analyst digital|primark|IE": {
     "company": "Primark",
     "first_seen": "2026-10-16",
@@ -4611,6 +4632,13 @@
     "region": "DE",
     "source": "linkedin",
     "title": "Business Analyst \u2013 Web Banking"
+  },
+  "business analyst(banking-payment integration)|ibu|UK": {
+    "company": "IBU",
+    "first_seen": "2026-12-22",
+    "region": "UK",
+    "source": "linkedin",
+    "title": "Business Analyst(Banking-Payment Integration)"
   },
   "business analyst(payments domain)|societe generale global solution centre|IN": {
     "company": "Societe Generale Global Solution Centre",
@@ -5718,6 +5746,13 @@
     "source": "linkedin",
     "title": "Business Analyst"
   },
+  "business analyst|innovatiq solutions pte. ltd.|SG": {
+    "company": "INNOVATIQ SOLUTIONS PTE. LTD.",
+    "first_seen": "2026-12-22",
+    "region": "SG",
+    "source": "indeed",
+    "title": "Business Analyst"
+  },
   "business analyst|innovo group|AE": {
     "company": "Innovo Group",
     "first_seen": "2026-09-23",
@@ -6131,6 +6166,13 @@
     "source": "indeed",
     "title": "Business Analyst"
   },
+  "business analyst|r systems|SG": {
+    "company": "R Systems",
+    "first_seen": "2026-12-22",
+    "region": "SG",
+    "source": "indeed",
+    "title": "Business Analyst"
+  },
   "business analyst|ramaiah institute for advanced skills and technology (riasat)|IN": {
     "company": "Ramaiah Institute for Advanced Skills and Technology (RIASAT)",
     "first_seen": "2026-09-10",
@@ -6519,6 +6561,13 @@
   "business analyst|trinity consulting services pte. ltd.|SG": {
     "company": "TRINITY CONSULTING SERVICES PTE. LTD.",
     "first_seen": "2026-10-29",
+    "region": "SG",
+    "source": "indeed",
+    "title": "Business Analyst"
+  },
+  "business analyst|trinity hr solutions pte. ltd.|SG": {
+    "company": "Trinity HR Solutions Pte. Ltd.",
+    "first_seen": "2026-12-22",
     "region": "SG",
     "source": "indeed",
     "title": "Business Analyst"
@@ -8140,6 +8189,13 @@
     "source": "linkedin",
     "title": "Business Process Analyst"
   },
+  "business process manager|sandvik|IE": {
+    "company": "Sandvik",
+    "first_seen": "2026-12-22",
+    "region": "IE",
+    "source": "indeed",
+    "title": "Business Process Manager"
+  },
   "business processes & systems analyst|harris group|IE": {
     "company": "Harris Group",
     "first_seen": "2026-09-08",
@@ -8160,6 +8216,13 @@
     "region": "NL",
     "source": "indeed",
     "title": "Business Product Analyst Level 1"
+  },
+  "business product analyst level 2|klm royal dutch airlines|NL": {
+    "company": "KLM Royal Dutch Airlines",
+    "first_seen": "2026-12-22",
+    "region": "NL",
+    "source": "linkedin",
+    "title": "Business Product Analyst Level 2"
   },
   "business product analyst level 2|klm|NL": {
     "company": "KLM",
@@ -8727,6 +8790,13 @@
     "region": "LU",
     "source": "indeed",
     "title": "Client Relationship Manager"
+  },
+  "client service executive|hsbc|LU": {
+    "company": "HSBC",
+    "first_seen": "2026-12-22",
+    "region": "LU",
+    "source": "indeed",
+    "title": "Client Service Executive"
   },
   "client solution & strategy specialist (institutional)|ebury|LU": {
     "company": "Ebury",
@@ -9351,6 +9421,13 @@
     "source": "indeed",
     "title": "Cross-Border Product Owner"
   },
+  "cross-border product owner|jobgether|LU": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-22",
+    "region": "LU",
+    "source": "linkedin",
+    "title": "Cross-Border Product Owner"
+  },
   "cross-border shopping country site manager|\u5c71\u897f\u8de8\u5883\u7535\u5546\u7269\u6d41\u6709\u9650\u516c\u53f8|REMOTE": {
     "company": "\u5c71\u897f\u8de8\u5883\u7535\u5546\u7269\u6d41\u6709\u9650\u516c\u53f8",
     "first_seen": "2026-10-08",
@@ -9588,6 +9665,13 @@
     "region": "DE",
     "source": "linkedin",
     "title": "Customer Value & Growth Manager - New Initiatives"
+  },
+  "cx product operations analyst|ethos life|IN": {
+    "company": "Ethos Life",
+    "first_seen": "2026-12-22",
+    "region": "IN",
+    "source": "indeed",
+    "title": "CX Product Operations Analyst"
   },
   "cx product operations analyst|ethos|IN": {
     "company": "Ethos",
@@ -9915,6 +9999,13 @@
     "company": "Nedap",
     "first_seen": "2026-08-04",
     "region": "NL",
+    "source": "linkedin",
+    "title": "Data Analyst"
+  },
+  "data analyst|offertoday sg|SG": {
+    "company": "OfferToday SG",
+    "first_seen": "2026-12-22",
+    "region": "SG",
     "source": "linkedin",
     "title": "Data Analyst"
   },
@@ -10492,6 +10583,13 @@
     "source": "indeed",
     "title": "Demand Planner"
   },
+  "deployment manager|zauber|DE": {
+    "company": "Zauber",
+    "first_seen": "2026-12-22",
+    "region": "DE",
+    "source": "indeed",
+    "title": "Deployment Manager"
+  },
   "deployment technology product manager|workday|IE": {
     "company": "Workday",
     "first_seen": "2026-09-23",
@@ -10632,6 +10730,13 @@
     "source": "linkedin",
     "title": "Digital Business Growth Manager (f/m/d)"
   },
+  "digital business operations & performance|airbus|IN": {
+    "company": "Airbus",
+    "first_seen": "2026-12-22",
+    "region": "IN",
+    "source": "indeed",
+    "title": "Digital Business Operations & Performance"
+  },
   "digital data analyst|sonova group|DE": {
     "company": "Sonova Group",
     "first_seen": "2026-10-16",
@@ -10736,6 +10841,13 @@
     "region": "LU",
     "source": "linkedin",
     "title": "Digital Marketing Brand Manager - Luxembourg"
+  },
+  "digital marketing manager (india)|nile|IN": {
+    "company": "Nile",
+    "first_seen": "2026-12-22",
+    "region": "IN",
+    "source": "linkedin",
+    "title": "Digital Marketing Manager (India)"
   },
   "digital marketing manager (m/w/d)|sony pictures entertainment|DE": {
     "company": "Sony Pictures Entertainment",
@@ -10967,6 +11079,13 @@
     "region": "IN",
     "source": "indeed",
     "title": "Digital Product Management - Associate"
+  },
+  "digital product manager ai|kpn|NL": {
+    "company": "KPN",
+    "first_seen": "2026-12-22",
+    "region": "NL",
+    "source": "indeed",
+    "title": "Digital Product Manager AI"
   },
   "digital product manager|bupa|UK": {
     "company": "Bupa",
@@ -11731,6 +11850,13 @@
     "source": "indeed",
     "title": "Expert Product Manager \u2013 Netwrix Auditor"
   },
+  "expert product operations manager|lucanet group|DE": {
+    "company": "Lucanet Group",
+    "first_seen": "2026-12-22",
+    "region": "DE",
+    "source": "indeed",
+    "title": "Expert Product Operations Manager"
+  },
   "family office business analyst & executive assistant|zenomax intl|REMOTE": {
     "company": "Zenomax Intl",
     "first_seen": "2026-12-16",
@@ -12281,6 +12407,13 @@
     "company": "Ocean Holidays",
     "first_seen": "2026-10-06",
     "region": "UK",
+    "source": "indeed",
+    "title": "Global Product Manager"
+  },
+  "global product manager|sivantos inc.|SG": {
+    "company": "Sivantos Inc.",
+    "first_seen": "2026-12-22",
+    "region": "SG",
     "source": "indeed",
     "title": "Global Product Manager"
   },
@@ -14335,6 +14468,13 @@
     "source": "indeed",
     "title": "International Controllers - Regulatory Reporting & Digitalisation Business Analyst"
   },
+  "international digital growth manager|reformation|UK": {
+    "company": "Reformation",
+    "first_seen": "2026-12-22",
+    "region": "UK",
+    "source": "linkedin",
+    "title": "International Digital Growth Manager"
+  },
   "international finance program management|anthropic|IE": {
     "company": "Anthropic",
     "first_seen": "2026-10-31",
@@ -15000,6 +15140,13 @@
     "source": "indeed",
     "title": "Junior Business Analyst"
   },
+  "junior business analyst|silverflow|NL": {
+    "company": "Silverflow",
+    "first_seen": "2026-12-22",
+    "region": "NL",
+    "source": "indeed",
+    "title": "Junior Business Analyst"
+  },
   "junior business analyst|sunline technology (singapore) pte. ltd.|SG": {
     "company": "SUNLINE TECHNOLOGY (SINGAPORE) PTE. LTD.",
     "first_seen": "2026-10-23",
@@ -15076,6 +15223,13 @@
     "region": "AE",
     "source": "indeed",
     "title": "Junior Corporate Lawyer \u2013 Company Formation Experience Required Immediate Hiring | Dubai"
+  },
+  "junior credit analyst|mondu|DE": {
+    "company": "Mondu",
+    "first_seen": "2026-12-22",
+    "region": "DE",
+    "source": "indeed",
+    "title": "Junior Credit Analyst"
   },
   "junior data analyst - customer identity|n26|DE": {
     "company": "N26",
@@ -15441,6 +15595,13 @@
     "source": "indeed",
     "title": "Junior Product Manager"
   },
+  "junior product manager|silverflow|NL": {
+    "company": "Silverflow",
+    "first_seen": "2026-12-22",
+    "region": "NL",
+    "source": "indeed",
+    "title": "Junior Product Manager"
+  },
   "junior product owner / project manager|clever\u00b0franke|NL": {
     "company": "CLEVER\u00b0FRANKE",
     "first_seen": "2026-08-19",
@@ -15636,6 +15797,13 @@
     "region": "NL",
     "source": "linkedin",
     "title": "Legal AI Growth Manager"
+  },
+  "lenses brand and product manager, gcc|essilorluxottica|AE": {
+    "company": "EssilorLuxottica",
+    "first_seen": "2026-12-22",
+    "region": "AE",
+    "source": "indeed",
+    "title": "Lenses Brand and Product Manager, GCC"
   },
   "lfpse product manager|nhs|UK": {
     "company": "NHS",
@@ -15853,6 +16021,13 @@
     "region": "AE",
     "source": "indeed",
     "title": "Manager Brand and Marketing Programme"
+  },
+  "manager business development area 2|cargolux airlines|LU": {
+    "company": "Cargolux Airlines",
+    "first_seen": "2026-12-22",
+    "region": "LU",
+    "source": "linkedin",
+    "title": "Manager Business Development Area 2"
   },
   "manager digital marketing (m/f/x)|cape - centre des arts pluriels ettelbruck|LU": {
     "company": "CAPE - Centre des Arts Pluriels Ettelbruck",
@@ -16694,6 +16869,13 @@
     "source": "linkedin",
     "title": "Marketing Manager, Brand Experience"
   },
+  "marketing manager, gtm | saas|coolset|NL": {
+    "company": "Coolset",
+    "first_seen": "2026-12-22",
+    "region": "NL",
+    "source": "linkedin",
+    "title": "Marketing Manager, GTM | SaaS"
+  },
   "marketing manager, ireland|skillonnet|IE": {
     "company": "SkillOnNet",
     "first_seen": "2026-12-15",
@@ -16748,6 +16930,13 @@
     "first_seen": "2026-10-22",
     "region": "AE",
     "source": "indeed",
+    "title": "Marketing Manager"
+  },
+  "marketing manager|built different|NL": {
+    "company": "Built Different",
+    "first_seen": "2026-12-22",
+    "region": "NL",
+    "source": "linkedin",
     "title": "Marketing Manager"
   },
   "marketing manager|caribbean paradise llc|AE": {
@@ -17044,6 +17233,13 @@
     "source": "linkedin",
     "title": "Medior Business Analyst"
   },
+  "medior product owner e-commerce|united retail b.v.|NL": {
+    "company": "United Retail B.V.",
+    "first_seen": "2026-12-22",
+    "region": "NL",
+    "source": "indeed",
+    "title": "Medior Product Owner E-Commerce"
+  },
   "meewerkstage marketing out of home|jde peet's|NL": {
     "company": "JDE Peet's",
     "first_seen": "2026-10-22",
@@ -17197,6 +17393,13 @@
     "region": "UK",
     "source": "indeed",
     "title": "New Business Manager, CTV & Programmatic"
+  },
+  "new venture strategy manager:in (w/m/d)|enpal|DE": {
+    "company": "Enpal",
+    "first_seen": "2026-12-22",
+    "region": "DE",
+    "source": "linkedin",
+    "title": "New Venture Strategy Manager:in (w/m/d)"
   },
   "nursery deputy manager - level 3 qualified|hungry caterpillar day nurseries ltd|UK": {
     "company": "Hungry Caterpillar Day Nurseries Ltd",
@@ -17825,6 +18028,13 @@
     "company": "Sitly",
     "first_seen": "2026-08-02",
     "region": "NL",
+    "source": "linkedin",
+    "title": "Performance Marketing Manager"
+  },
+  "performance marketing manager|tatvacare|IN": {
+    "company": "TatvaCare",
+    "first_seen": "2026-12-22",
+    "region": "IN",
     "source": "linkedin",
     "title": "Performance Marketing Manager"
   },
@@ -18465,6 +18675,13 @@
     "source": "linkedin",
     "title": "Product Analyst"
   },
+  "product analyst|investengine|UK": {
+    "company": "InvestEngine",
+    "first_seen": "2026-12-22",
+    "region": "UK",
+    "source": "indeed",
+    "title": "Product Analyst"
+  },
   "product analyst|invygo|REMOTE": {
     "company": "invygo",
     "first_seen": "2026-09-25",
@@ -18910,6 +19127,13 @@
     "company": "MarSci Limited",
     "first_seen": "2026-10-13",
     "region": "IE",
+    "source": "indeed",
+    "title": "Product Designer"
+  },
+  "product designer|powerus|DE": {
+    "company": "PowerUs",
+    "first_seen": "2026-12-22",
+    "region": "DE",
     "source": "indeed",
     "title": "Product Designer"
   },
@@ -19648,6 +19872,13 @@
     "source": "linkedin",
     "title": "Product Manager - Brokerage - UK"
   },
+  "product manager - builder (ai)|guesty|UK": {
+    "company": "Guesty",
+    "first_seen": "2026-12-22",
+    "region": "UK",
+    "source": "indeed",
+    "title": "Product Manager - Builder (AI)"
+  },
   "product manager - business intelligence & analytics|motorola solutions|IN": {
     "company": "Motorola Solutions",
     "first_seen": "2026-09-15",
@@ -19718,6 +19949,13 @@
     "source": "linkedin",
     "title": "Product Manager - Crypto Trading"
   },
+  "product manager - customer readiness|bizimply|IE": {
+    "company": "Bizimply",
+    "first_seen": "2026-12-22",
+    "region": "IE",
+    "source": "indeed",
+    "title": "Product Manager - Customer Readiness"
+  },
   "product manager - data & analytics|nodeworthy pte. ltd.|SG": {
     "company": "NODEWORTHY PTE. LTD.",
     "first_seen": "2026-09-25",
@@ -19787,6 +20025,13 @@
     "region": "UK",
     "source": "indeed",
     "title": "Product Manager - Discovery & Gift Building"
+  },
+  "product manager - disputes|silverflow|NL": {
+    "company": "Silverflow",
+    "first_seen": "2026-12-22",
+    "region": "NL",
+    "source": "indeed",
+    "title": "Product Manager - Disputes"
   },
   "product manager - energy market|tibber|DE": {
     "company": "Tibber",
@@ -19920,6 +20165,13 @@
     "region": "UK",
     "source": "indeed",
     "title": "Product Manager - iLottery"
+  },
+  "product manager - integrations|u.s. bank|IE": {
+    "company": "U.S. Bank",
+    "first_seen": "2026-12-22",
+    "region": "IE",
+    "source": "indeed",
+    "title": "Product Manager - Integrations"
   },
   "product manager - kt|dci consultants private limited|SG": {
     "company": "DCI CONSULTANTS PRIVATE LIMITED",
@@ -20166,6 +20418,13 @@
     "source": "linkedin",
     "title": "Product Manager - Technical, International Preferences"
   },
+  "product manager - trading|stx group|NL": {
+    "company": "STX Group",
+    "first_seen": "2026-12-22",
+    "region": "NL",
+    "source": "indeed",
+    "title": "Product Manager - Trading"
+  },
   "product manager - transaction processing|silverflow|NL": {
     "company": "Silverflow",
     "first_seen": "2026-10-30",
@@ -20186,6 +20445,13 @@
     "region": "NL",
     "source": "indeed",
     "title": "Product Manager / Assortimentsbeheerder"
+  },
+  "product manager / product analyst - 12 months cdd|vml|LU": {
+    "company": "VML",
+    "first_seen": "2026-12-22",
+    "region": "LU",
+    "source": "linkedin",
+    "title": "Product Manager / Product Analyst - 12 months CDD"
   },
   "product manager / product owner checkout & fulfilment|praxis doe-het-zelf center|NL": {
     "company": "Praxis Doe-Het-Zelf Center",
@@ -24163,6 +24429,13 @@
     "source": "indeed",
     "title": "Product Owner - B2B SaaS Fintech"
   },
+  "product owner - branch hub|post office ltd|UK": {
+    "company": "Post Office Ltd",
+    "first_seen": "2026-12-22",
+    "region": "UK",
+    "source": "linkedin",
+    "title": "Product Owner - Branch Hub"
+  },
   "product owner - channels, client lifecycle management (assistant vice president/vice president)|bank of singapore, asia\u2019s global private bank|SG": {
     "company": "Bank of Singapore, Asia\u2019s Global Private Bank",
     "first_seen": "2026-12-19",
@@ -24638,6 +24911,13 @@
     "region": "UK",
     "source": "linkedin",
     "title": "Product Owner Cold Chain Monitoring"
+  },
+  "product owner consultant \u2013 accounting & financial products subledger (sap fpsl)|taleo consulting|LU": {
+    "company": "Taleo Consulting",
+    "first_seen": "2026-12-22",
+    "region": "LU",
+    "source": "linkedin",
+    "title": "Product Owner Consultant \u2013 Accounting & Financial Products Subledger (SAP FPSL)"
   },
   "product owner consumer interaction|rabobank|NL": {
     "company": "Rabobank",
@@ -25612,6 +25892,13 @@
     "source": "linkedin",
     "title": "Product Owner"
   },
+  "product owner|capco|IN": {
+    "company": "Capco",
+    "first_seen": "2026-12-22",
+    "region": "IN",
+    "source": "linkedin",
+    "title": "Product Owner"
+  },
   "product owner|capgemini|UK": {
     "company": "Capgemini",
     "first_seen": "2026-10-02",
@@ -26093,6 +26380,13 @@
     "first_seen": "2026-09-04",
     "region": "NL",
     "source": "linkedin",
+    "title": "Product Owner"
+  },
+  "product owner|openbaar ministerie|NL": {
+    "company": "Openbaar Ministerie",
+    "first_seen": "2026-12-22",
+    "region": "NL",
+    "source": "indeed",
     "title": "Product Owner"
   },
   "product owner|openbet|UK": {
@@ -27712,6 +28006,13 @@
     "source": "linkedin",
     "title": "Salesforce Business Analyst"
   },
+  "salesforce business analyst|techcarrot|AE": {
+    "company": "techcarrot",
+    "first_seen": "2026-12-22",
+    "region": "AE",
+    "source": "linkedin",
+    "title": "Salesforce Business Analyst"
+  },
   "salesforce crm business analyst|ltm limited|UK": {
     "company": "LTM Limited",
     "first_seen": "2026-10-16",
@@ -27774,6 +28075,13 @@
     "region": "UK",
     "source": "linkedin",
     "title": "SAP Ariba Product Owner"
+  },
+  "sap fpsl product owner \u2013 financial systems & accounting (m/f/d)|halian | managed services, recruitment agency & contract staffing|LU": {
+    "company": "Halian | Managed Services, Recruitment Agency & Contract Staffing",
+    "first_seen": "2026-12-22",
+    "region": "LU",
+    "source": "linkedin",
+    "title": "SAP FPSL Product Owner \u2013 Financial Systems & Accounting (m/f/d)"
   },
   "scale campaigns & abm manager - workvivo|zoom|IE": {
     "company": "Zoom",
@@ -28740,6 +29048,13 @@
     "region": "REMOTE",
     "source": "indeed",
     "title": "Technical Analyst - Data, Integration and APIs (Aladdin Wealth)"
+  },
+  "technical business analyst (2-month fixed-price product build + optional zero-hours)|coventry street services limited|UK": {
+    "company": "Coventry Street Services Limited",
+    "first_seen": "2026-12-22",
+    "region": "UK",
+    "source": "indeed",
+    "title": "Technical Business Analyst (2-Month Fixed-Price Product Build + Optional Zero-Hours)"
   },
   "technical business analyst (arabic speaking)|popcorn|AE": {
     "company": "Popcorn",
@@ -29874,6 +30189,13 @@
     "region": "IE",
     "source": "linkedin",
     "title": "Vice President, Product Owner"
+  },
+  "vie - junior product manager, global government|ses satellites|LU": {
+    "company": "SES Satellites",
+    "first_seen": "2026-12-22",
+    "region": "LU",
+    "source": "linkedin",
+    "title": "VIE - Junior Product Manager, Global Government"
   },
   "visualization & product development analyst|trane technologies|IN": {
     "company": "Trane Technologies",
